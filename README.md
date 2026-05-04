@@ -1,5 +1,7 @@
 # Mini Notepad C++
 
+🚀 CLI-based text editor built in C++ with undo/redo and multi-tab support
+
 ## 📌 Overview
 
 Mini Notepad adalah aplikasi text editor sederhana berbasis Command Line Interface (CLI) yang dibangun menggunakan C++.
